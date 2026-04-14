@@ -1,26 +1,77 @@
 :root {
+    /* Variáveis */
     --cor-primaria: #00030C; /* --cor-de-fundo */
     --cor-secundaria: #FFF; /* --branco-principal */
     --cor-terciaria: #C0C0C0; /* --cinza-secundario */
     --cor-botao: #167BF7; /* --botao-azul */
+    --fonte-principal: 'Inter', sans-serif;
 }
 
 * {
+    /* Box Model (tamanho e espaçamento) */
     margin: 0;
     padding: 0;
 }
 
 body {
+    /* Visual / Aparência */
     background-color: var(--cor-primaria);
+
+    /* Tipografia (textos) */
     color: var(--cor-secundaria);
+    font-family: var(--fonte-principal);
+    font-size: 1rem;
+    font-weight: 400;
 }
 
 .container {
+    /* Layout (posicionamento e comportamento) */
+    display: grid;
+    grid-template-columns: 50% 50%;
+
+    /* Box Model (tamanho e espaçamento) */
     height: 100vh;
 }
 
 .principal {
+    /* Visual / Aparência */
     background-image: url("./../assets/background.png");
     background-repeat: no-repeat;
     background-size: contain;
+}
+
+.container__titulo {
+    /* Tipografia (textos) */
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.container__botao {
+    /* Layout (posicionamento e comportamento) */
+    display: block;
+    
+    /* Box Model (tamanho e espaçamento) */
+    padding: 1rem;
+    
+    /* Visual / Aparência */
+    background-color: var(--cor-botao);
+    border-radius: 5px;
+    
+    /* Tipografia (textos) */
+    color: var(--cor-secundaria);
+    text-decoration: none;
+}
+
+.container__botao-alura {
+    /* Layout (posicionamento e comportamento) */
+    border: 2px solid var(--cor-secundaria);
+
+    /* Visual / Aparência */
+    background-color: transparent;
+}
+
+.container__aviso {
+    /* Tipografia (textos) */
+    color: var(--cor-terciaria);
+    font-size: 0.75rem;
 }
