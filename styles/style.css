@@ -1,9 +1,9 @@
 :root {
     /* Variáveis */
-    --cor-primaria: #00030C; /* --cor-de-fundo */
-    --cor-secundaria: #FFF; /* --branco-principal */
-    --cor-terciaria: #C0C0C0; /* --cinza-secundario */
-    --cor-botao: #167BF7; /* --botao-azul */
+    --cor-primaria: #00030C;
+    --cor-secundaria: #FFF;
+    --cor-terciaria: #C0C0C0;
+    --cor-botao: #167BF7;
     --fonte-principal: 'Inter', sans-serif;
 }
 
@@ -130,4 +130,71 @@ body {
 
     /* Box Model */
     margin-top: 1rem;
+}
+
+.dispositivos {
+    /* Layout */
+    text-align: center;
+}
+
+.dispositivos__titulo {
+    /* Tipografia */
+    font-size: 3rem;
+}
+
+.dispositivos__lista {
+    /* Layout */
+    display: flex;
+    justify-content: center;
+
+    /* Box Model */
+    margin: 5rem 0;
+
+    /* Tipografia */
+    list-style-type: none;
+}
+
+.dispositivos__lista__item {
+    /* Tipografia */
+    font-size: 2rem;
+}
+
+.rodape {
+    /* Layout */
+    text-align: center;
+
+    /* Box Model */
+    margin: 0 10rem;
+}
+
+.rodape__lista {
+    /* Layout */
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+
+    /* Box Model */
+    margin: 3rem 0 2rem 0;
+
+    /* Tipografia */
+    list-style-type: none;
+}
+
+.rodape__lista__item a {
+    /* Tipografia */
+    color: var(--cor-secundaria);
+    text-decoration: none;
+}
+
+.rodape__lista__item a:hover {
+    color: var(--cor-botao);
+}
+
+.rodape__texto {
+    /* Box Model */
+    margin: 2rem 0;
+
+    /* Tipografia */
+    color: var(--cor-terciaria);
+    font-size: 0.875rem;
 }
